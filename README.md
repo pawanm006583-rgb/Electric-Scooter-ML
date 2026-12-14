@@ -25,23 +25,6 @@
 
 </div>
 
----
-
-## ◈ Navigation
-
-<p align="center">
-  <a href="#-overview">Overview</a> •
-  <a href="#-problem-statement">Problem</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-dataset">Dataset</a> •
-  <a href="#-workflow">Workflow</a> •
-  <a href="#-model-comparison">Results</a> •
-  <a href="#-dashboard">Dashboard</a> •
-  <a href="#-installation">Installation</a>
-</p>
-
----
-
 <a id="-overview"></a>
 
 ## ◈ 01 — Project Overview
@@ -378,7 +361,7 @@ Follow these steps to run the project locally.
 ### Step 1 — Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/pawanm006583-rgb/Electric-Scooter-ML.git
 ```
 
 ### Step 2 — Navigate into the project
