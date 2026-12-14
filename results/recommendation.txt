@@ -1,0 +1,17 @@
+
+MODEL RECOMMENDATION
+
+Recommended Model: Logistic Regression
+
+Accuracy: 78%
+Precision: 81.22%
+Recall: 93.63%
+F1-Score: 86.98%
+Mean CV Accuracy: 79.13%
+
+Reason:
+Logistic Regression achieved the highest
+performance across all five evaluation metrics.
+
+Therefore, it is selected as the recommended
+model for predicting electric scooter purchase intent.
